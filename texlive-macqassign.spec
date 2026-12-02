@@ -6,10 +6,10 @@
 # catalog-version 1
 Name:		texlive-macqassign
 Version:	1
-Release:	12
+Release:	13
 Summary:	Typeset assignments for Macquarie University
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/macqassign
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/macqassign.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/macqassign.doc.tar.xz
